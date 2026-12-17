@@ -44,7 +44,7 @@ header{min-height:66px;display:flex;align-items:center;justify-content:space-bet
 </main>
 <script>
 const API_BASE='https://anifam-api-backend.onrender.com';
-const apiUrl=path=>API_BASE+'/'+String(path).replace(/^\\//,'');
+const apiUrl=path=>API_BASE+'/'+(String(path).startsWith('/')?String(path).slice(1):String(path));
 const $=id=>document.getElementById(id);
 let homeData={},searchPage=1,searchQuery='',searchHasMore=false,searchTotal=0;
 function arr(v){return Array.isArray(v)?v:[]}
