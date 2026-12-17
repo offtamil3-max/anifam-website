@@ -16,3 +16,6 @@ GitHub Pages hosts the static website. Render runs `server.mjs`, including the A
 
 ## Notes
 The Render Free service may sleep when idle and take time to wake. Actual playback depends on the upstream provider's availability, permissions, and the user's connection. Use upstream media only where authorised; this project does not bypass DRM, authentication, geo-restrictions, or access controls.
+
+
+GitHub Pages source is configured to deploy from the GitHub Actions workflow.
